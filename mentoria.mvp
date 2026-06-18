@@ -1,0 +1,15 @@
+import React, { useState } from 'react';
+
+export default function App() {
+  const [page, setPage] = useState('home');
+  return (
+    <div style={{ padding: '20px' }}>
+      <h1>Mentoria Hub</h1>
+      <button onClick={() => setPage('home')}>Главная</button>
+      <button onClick={() => setPage('admin')}>Админка</button>
+      
+      {page === 'home' && <h2>Список возможностей</h2>}
+      {page === 'admin' && <h2>Админ-панель</h2>}
+    </div>
+  );
+}
